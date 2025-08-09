@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emprendimiento en Neira, Caldas</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+    <header class="bg-success text-white text-center py-4">
+        <h1>Emprendimiento e Innovación en Neira (Caldas)</h1>
+        <p>Proyecto Red Comunitaria – Nivel Explorador</p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">NeiraEmprende</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#formulario">Formulario</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tabla">Datos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="imagenes/neira1.jpg" class="d-block w-100" alt="Paisaje de Neira">
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/cafe2.jpg" class="d-block w-100" alt="Cultivos de café">
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/feria3.jpg" class="d-block w-100" alt="Feria de emprendimiento">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+
+    <main class="container my-4">
+        <section id="inicio">
+            <h2>¿Qué es el emprendimiento?</h2>
+            <p>El emprendimiento es la capacidad de identificar oportunidades y desarrollar ideas o negocios innovadores...</p>
+        </section>
+
+        <section id="formulario">
+            <h2>Formulario de Interés</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre completo</label>
+                    <input type="text" class="form-control" id="nombre" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Correo electrónico</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="edad" class="form-label">Edad</label>
+                    <input type="number" class="form-control" id="edad" min="10" max="99">
+                </div>
+                <button type="submit" class="btn btn-success">Enviar</button>
+            </form>
+        </section>
+
+        <section id="tabla" class="mt-5">
+            <h2>Datos de Emprendimiento</h2>
+            <table class="table table-bordered table-striped">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Nombre</th>
+                        <th>Tipo</th>
+                        <th>Año</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Neira Café</td><td>Agroindustria</td><td>2023</td></tr>
+                    <tr><td>2</td><td>Finca Tour</td><td>Turismo</td><td>2022</td></tr>
+                    <tr><td>3</td><td>Corcho Neirano</td><td>Gastronomía</td><td>2021</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <aside class="bg-light p-4">
+        <h3>Conéctate con nosotros</h3>
+        <div class="d-flex gap-3">
+            <a href="https://facebook.com" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="32"></a>
+            <a href="https://instagram.com" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" width="32"></a>
+            <a href="https://x.com" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968958.png" width="32"></a>
+        </div>
+    </aside>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Proyecto Neira Emprende. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
+
